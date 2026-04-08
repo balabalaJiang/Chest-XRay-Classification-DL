@@ -37,6 +37,9 @@
 
 ## 📈 實驗結果展示
 
+### 權重下載 (Pre-trained Model)
+由於模型檔案較大，請至此 [下載連結](https://1drv.ms/u/c/86f3f29aa67a2524/IQDkVnTyikY2T7Du2WH68JOeAbVnNcqQmPBzZ4dN73XwMT0?e=Im8lea) 取得 `chest_xray_model.h5`，並將其放入 `results/` 資料夾。
+
 ### 1. 訓練曲線 (Accuracy & Loss)
 ![Learning Curves](results/learning_curves.png)
 *說明：展示模型在訓練集與驗證集上的收斂情況。*
