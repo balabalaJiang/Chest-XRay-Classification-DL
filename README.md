@@ -42,14 +42,17 @@
 
 ### 1. 訓練曲線 (Accuracy & Loss)
 ![Learning Curves](results/learning_curves.png)
-*說明：展示模型在訓練集與驗證集上的收斂情況。*
+
+說明：展示模型在訓練集與驗證集上的收斂情況。*
 
 ### 2. 混淆矩陣 (Confusion Matrix)
 ![Confusion Matrix](results/confusion_matrix.png)
+
 *說明：具體呈現各類肺部疾病被預測的準確分布。*
 
 ### 3. 分類指標分析 (Precision, Recall, F1-Score)
 ![Performance Metrics](results/performance_metrics.png)
+
 *說明：顯示模型在不同類別下的細節效能指標。*
 
 ## 🛠️ 如何執行
