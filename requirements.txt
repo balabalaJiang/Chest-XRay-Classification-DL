@@ -1,0 +1,40 @@
+==========================================
+
+胸部 X 光影像自動化分類專案 - 環境依賴清單
+
+==========================================
+
+核心深度學習框架
+
+負責模型構建、訓練與推論 (建議版本 2.10.0 以上以支援較新的 API)
+
+tensorflow>=2.10.0
+
+資料處理與數值運算
+
+用於處理 DataFrame 標籤與矩陣運算
+
+numpy
+pandas
+
+影像處理
+
+opencv-python: 用於實作 CLAHE 演算法與支援中文路徑讀取
+
+Pillow: 基本影像讀取與顯示支援
+
+opencv-python
+Pillow
+
+數據視覺化與繪圖
+
+用於繪製訓練曲線 (Accuracy/Loss)、混淆矩陣與效能指標圖
+
+matplotlib
+seaborn
+
+機器學習工具與評估指標
+
+用於資料集分割 (train_test_split) 與計算 Precision, Recall, F1-Score
+
+scikit-learn
