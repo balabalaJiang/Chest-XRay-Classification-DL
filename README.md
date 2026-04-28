@@ -1,4 +1,4 @@
-# 胸部 X 光影像自動化分類：基於卷積神經網絡之研究與實踐
+# 胸部 X 光影像自動化分類：基於卷積神經網路之研究與實踐
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)](https://www.tensorflow.org/)
